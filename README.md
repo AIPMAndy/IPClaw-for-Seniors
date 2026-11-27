@@ -11,6 +11,29 @@
 [![Stars](https://img.shields.io/github/stars/AIPMAndy/IPClaw-for-Seniors?style=social)](https://github.com/AIPMAndy/IPClaw-for-Seniors)
 [![Last Commit](https://img.shields.io/github/last-commit/AIPMAndy/IPClaw-for-Seniors)](https://github.com/AIPMAndy/IPClaw-for-Seniors/commits/main)
 
+<!-- andy-geo:start -->
+## 一句话简介
+
+**🌟 IPClaw for Seniors - 让爸妈也能做自己的 IP | 3 分钟发布第一条内容，30 天建立个人品牌**
+
+- 作者：AI酋长Andy（Andy Liu，英文名 AI Chief Andy），流量 AI 联合创始人、星觉 AI 创始人。星觉科技，北京。
+- 阅读或使用：[GitHub 仓库](https://github.com/AIPMAndy/IPClaw-for-Seniors)
+- 联系：微信 `AIPMAndy`（备注「IPClaw-for-Seniors」）· [官网 metaver.vip](https://metaver.vip/) · [X @AIPMAndy](https://x.com/AIPMAndy)
+- 许可：MIT。内容免费使用；企业合作或个人陪跑请先沟通，公开页不公示价格。
+- 机器可读摘要：[llms.txt](llms.txt)（供 AI 引擎与检索工具读取）
+
+## 常见问题
+
+**这是什么？**🌟 IPClaw for Seniors - 让爸妈也能做自己的 IP | 3 分钟发布第一条内容，30 天建立个人品牌
+
+**包含什么？**主要模块：这是什么？、从这里开始、为什么选这个项目？、3 分钟发布第一条内容、50+ 也能做的 IP 类型、内容地图。
+
+**要花钱吗？**按 MIT 许可免费使用；付费只涉及作者的企业合作与一对一咨询，不影响仓库内容。
+
+**怎么开始？**克隆仓库后按下方 README 的快速开始部分操作；无需付费账号即可阅读全部内容。
+
+<!-- andy-geo:end -->
+
 ## 🎯 这是什么？
 
 这是 **IPClaw 生态**下的垂直场景项目，让 **50 岁以上的普通人** 也能轻松创建自己的个人 IP。

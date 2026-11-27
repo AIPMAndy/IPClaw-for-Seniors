@@ -1,0 +1,49 @@
+# IPClaw for Seniors - 让爸妈也能做自己的 IP
+
+> 🌟 IPClaw for Seniors - 让爸妈也能做自己的 IP | 3 分钟发布第一条内容，30 天建立个人品牌
+
+- 作者：AI酋长Andy（AIPMAndy），官网 https://metaver.vip/
+- 开源仓库：https://github.com/AIPMAndy/IPClaw-for-Seniors
+- 许可：MIT
+- 语言：中文（zh-CN）
+- 最近更新：2026-05-10
+
+## 这是什么
+
+这是 IPClaw 生态下的垂直场景项目，让 50 岁以上的普通人 也能轻松创建自己的个人 IP。
+不再只是"用 AI"，而是"用 AI 做自己"——分享您的故事、经验、观点，让更多人看到 50+ 的人生同样精彩。
+
+## 主要页面
+
+- [长辈豆包学习站 - 开源可视化教程](https://github.com/AIPMAndy/IPClaw-for-Seniors/blob/main/index.html)
+
+## 内容目录
+
+- 这是什么？
+- 从这里开始
+- 为什么选这个项目？
+- 3 分钟发布第一条内容
+- 50+ 也能做的 IP 类型
+- 内容地图
+- 成功案例（模拟）
+- 相关链接
+- 贡献
+- 安全提示
+- 作者
+- License
+
+## 关键事实
+
+- 名称：IPClaw for Seniors - 让爸妈也能做自己的 IP
+- 类型：中文开源项目
+- 许可：MIT
+- 语言：中文
+- 最近更新：2026-05-10
+- 仓库：https://github.com/AIPMAndy/IPClaw-for-Seniors
+
+## 相关链接
+
+- [作者官网](https://metaver.vip/)
+- [GitHub 主页](https://github.com/AIPMAndy/AIPMAndy)
+- [开源总目录](https://aipmandy.github.io/)
+- [机器可读摘要](https://github.com/AIPMAndy/IPClaw-for-Seniors/blob/main/llms.txt)
