@@ -153,3 +153,7 @@
 ---
 
 ⭐ 如果对你有帮助，请点个 Star。帮助更多爸妈做自己的 IP！
+
+---
+
+微信：`AIPMAndy` · 公司官网：[www.a6no1.cn](https://www.a6no1.cn/) · 个人官网：[metaver.vip](https://metaver.vip/)
